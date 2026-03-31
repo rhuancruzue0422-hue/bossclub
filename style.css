@@ -1,0 +1,31 @@
+body {
+  background: #0f0f0f;
+  color: white;
+  font-family: Arial;
+  padding: 15px;
+}
+
+input, button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #00c896;
+  color: white;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.card {
+  background: #1c1c1c;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boss Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+  <h1>Boss Club</h1>
+  <input id="email" placeholder="Email">
+  <input id="senha" type="password" placeholder="Senha">
+  <button onclick="login()">Entrar</button>
+  <button onclick="loginGoogle()">Google</button>
+</div>
+
+<div id="app" class="hidden">
+
+  <h2>Painel</h2>
+  <button onclick="logout()">Sair</button>
+
+  <h3>Dashboard</h3>
+  <div id="dashboard"></div>
+
+  <h3>Novo Empréstimo</h3>
+  <input id="cliente" placeholder="Nome do cliente">
+  <input id="valor" placeholder="Valor total">
+  <input id="parcelas" placeholder="Parcelas (máx 10)">
+  <input id="jurosDiario" placeholder="Juros diário (%)">
+
+  <button onclick="criarEmprestimo()">Criar</button>
+
+  <h3>Empréstimos</h3>
+  <div id="lista"></div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
